@@ -24,7 +24,7 @@
 ## Transaction Layer
   - Design of the Transaction Layer to support CONCURRENCY CONTROL
   - Detect deadlock and maintain the transaction table
-  - WIKI: **[4. Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/5.-Transaction-Layer-Design)**
+  - WIKI: **[5. Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/5.-Transaction-Layer-Design)**
 
 ## Recovery Layer
   - Design of the Recovery Layer to support RECOVERY
