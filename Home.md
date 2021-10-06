@@ -19,7 +19,7 @@
 ## Lock Layer
   - Design of the Lock Layer to support CONCURRENCY CONTROL
   - Mutex and condition variable are used to implement a locking mechanism
-  - WIKI: (https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)
+  - WIKI: **[4.-Lock-Layer-Design](https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)**
 
 ## Transaction Layer
   - Design of the Transaction Layer to support CONCURRENCY CONTROL
