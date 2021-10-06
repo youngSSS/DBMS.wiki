@@ -4,17 +4,17 @@
 ## B+ Tree
   - B+ Tree Analysis
   - Analysis of the B+ Tree to implement the Disk-based B+ Tree
-  - WIKI : 
+  - WIKI : **[01_Analysis B Tree](https://github.com/youngSSS/DBMS-original/wiki/01_Analysis-B--Tree)**
 
 ## Disk Layer & Index Layer
   - Design of the Disk Layer & Index Layer to improve data access
   - B+ Tree is used as database index structure
-  - WIKI: 
+  - WIKI: **[02_On Disk B Tree Design](https://github.com/youngSSS/DBMS-original/wiki/02_On-Disk-B--Tree-Design)**
   
 ## Buffer Layer
   - Design of the Buffer Layer to reduce disk I/O
   - LRU Policy and Mutex are used to implement buffer
-  - WIKI: 
+  - WIKI: **[03_Buffer Design](https://github.com/youngSSS/DBMS-original/wiki/03_Buffer-Design)**
 
 ## Lock Layer
   - Design of the Lock Layer to support CONCURRENCY CONTROL
@@ -27,4 +27,4 @@
 
 ## Recovery Layer
   - Design of the Recovery Layer to support RECOVERY
-  - WIKI: 
+  - WIKI: **[06_Recovery](https://github.com/youngSSS/DBMS-original/wiki/06_Recovery)**
