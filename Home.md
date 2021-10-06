@@ -19,12 +19,12 @@
 ## Lock Layer
   - Design of the Lock Layer to support CONCURRENCY CONTROL
   - Mutex and condition variable are used to implement a locking mechanism
-  - WIKI: **[4. Lock & Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)**
+  - WIKI: **[4. Lock Layer Design](https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)**
 
 ## Transaction Layer
   - Design of the Transaction Layer to support CONCURRENCY CONTROL
   - Detect deadlock and maintain the transaction table
-  - WIKI: **[4. Lock & Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/5.-Transaction-Layer-Design)**
+  - WIKI: **[4. Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/5.-Transaction-Layer-Design)**
 
 ## Recovery Layer
   - Design of the Recovery Layer to support RECOVERY
