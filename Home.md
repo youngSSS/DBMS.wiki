@@ -16,9 +16,14 @@
   - LRU Policy and Mutex are used to implement buffer
   - WIKI: **[03_Buffer Design](https://github.com/youngSSS/DBMS-original/wiki/03_Buffer-Design)**
 
-## Lock & Transaction Layer
-  - Design of Lock and Transaction Layer to support CONCURRENCY CONTROL
+## Lock Layer
+  - Design of the Lock Layer to support CONCURRENCY CONTROL
   - Mutex and condition variable are used to implement a locking mechanism
+  - WIKI: **[4. Lock & Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)**
+
+## Lock & Transaction Layer
+  - Design of the Transaction Layer to support CONCURRENCY CONTROL
+  - Detect deadlock and maintain the transaction table
   - WIKI: **[4. Lock & Transaction Layer Design](https://github.com/youngSSS/DBMS/wiki/4.-Lock-Layer-Design)**
 
 ## Recovery Layer
