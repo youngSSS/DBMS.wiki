@@ -28,4 +28,4 @@
 
 ## Recovery Layer
   - Design of the Recovery Layer to support RECOVERY
-  - WIKI: **[06_Recovery](https://github.com/youngSSS/DBMS-original/wiki/06_Recovery)**
+  - WIKI: **[6. Recovery Layer Design](https://github.com/youngSSS/DBMS/wiki/6.-Recovery-Layer-Design)**
